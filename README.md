@@ -87,4 +87,4 @@ flowchart LR
 
 ## 📜 License
 
-[MIT](LICENSE)
+© 2026 Ronnakorn Suthapornnakul. All rights reserved.
