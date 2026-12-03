@@ -2,10 +2,10 @@
 
 > A concept for production-line monitoring that reads machine and quality KPIs, spots abnormal behaviour, and suggests the most likely root causes so engineers can act faster.
 
-![Status](https://img.shields.io/badge/status-concept-lightgrey)
+![Status](https://img.shields.io/badge/status-in%20design-orange)
 ![Domain](https://img.shields.io/badge/domain-industrial%20automation-orange)
 
-> **Project status: Concept.** This repository describes the problem, the proposed architecture and the plan for a proof of concept. <!-- TODO: update when a demo exists -->
+> **Project status: In design.** This repository describes the problem, the proposed architecture and the plan for a proof of concept. <!-- TODO: update when a demo exists -->
 
 ## 📌 Overview
 
@@ -83,7 +83,7 @@ flowchart LR
 
 ## 📄 Project Status
 
-`Concept`
+`In Design`
 
 ## 📜 License
 
