@@ -74,12 +74,12 @@ flowchart LR
 
 ## 👨‍💻 My Contribution
 
-<!-- TODO: e.g. "defined the problem from my internship/plant visit, designed the architecture, defined the KPIs and fault scenarios" -->
+- Defined the problem: slow root-cause finding on a feed-mill production line when OEE or energy use (kWh/ton) drops
+- Designed the system flow: PLC and sensor data → KPI engine → anomaly detection → root-cause ranking → dashboard, with manager approval for higher-impact actions
 
 ## 📚 References
 
 - ISO 22400 – KPIs for manufacturing operations management
-- <!-- TODO: papers / articles on OEE, SPC, predictive maintenance you read -->
 
 ## 📄 Project Status
 
